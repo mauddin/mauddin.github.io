@@ -1,15 +1,15 @@
 metadata:
-  citedby: 1221
+  citedby: 1247
   hindex: 16
-  i10index: 19
-  last_updated: '2026-11-07'
+  i10index: 20
+  last_updated: '2026-12-10'
 papers:
   FRKGYKoAAAAJ:3s1wT3WcHBgC:
     citations: 0
     title: A Combined Ecosystem and Engineering Decision-Making Framework for Optimized Enhanced Weathering
     year: '2024'
   FRKGYKoAAAAJ:4DMP91E08xMC:
-    citations: 87
+    citations: 89
     title: "Reliable Routing of Road\u2013Rail Intermodal Freight under Uncertainty"
     year: '2019'
   FRKGYKoAAAAJ:4JMBOYKVnBMC:
@@ -49,15 +49,15 @@ papers:
     title: Delivering Contextual Knowledge and Critical Skills of Disruptive Technologies through Problem-Based Learning in Research Experiences for Undergraduates Setting
     year: '2020'
   FRKGYKoAAAAJ:IWHjjKOFINEC:
-    citations: 5
+    citations: 7
     title: Assignment of Freight Traffic in a Large-Scale Intermodal Network under Uncertainty
     year: '2024'
   FRKGYKoAAAAJ:JV2RwH3_ST0C:
-    citations: 15
+    citations: 16
     title: Optimizing Hydrogen Fueling Infrastructure Plans on Freight Corridors for Heavy Duty Fuel Cell Electric Vehicles
     year: '2023'
   FRKGYKoAAAAJ:NMxIlDl6LWMC:
-    citations: 37
+    citations: 39
     title: Factors Influencing Mode Choice of Adults with Travel-Limiting Disability
     year: '2023'
   FRKGYKoAAAAJ:NaGl4SEjCO4C:
@@ -89,15 +89,15 @@ papers:
     title: An Interpretable Machine Learning Framework to Understand Bikeshare Demand before and during the COVID-19 Pandemic in New York City
     year: '2023'
   FRKGYKoAAAAJ:TQgYirikUcIC:
-    citations: 126
+    citations: 129
     title: Injury Severity Analysis of Truck-Involved Crashes under Different Weather Conditions
     year: '2020'
   FRKGYKoAAAAJ:Tyk-4Ss8FVUC:
-    citations: 64
+    citations: 66
     title: Routing Model for Multicommodity Freight in an Intermodal Network Under Disruptions
     year: '2016'
   FRKGYKoAAAAJ:ULOm3_A8WrAC:
-    citations: 60
+    citations: 62
     title: Pedestrian Injury Severity Analysis in Motor Vehicle Crashes in Ohio
     year: '2018'
   FRKGYKoAAAAJ:UeHWp8X0CEIC:
@@ -105,11 +105,11 @@ papers:
     title: "Evaluation of Google\u2019s Voice Recognition and Sentence Classification for Health Care Applications"
     year: '2015'
   FRKGYKoAAAAJ:WF5omc3nYNoC:
-    citations: 61
+    citations: 63
     title: Pavement Performance Evaluation Models for South Carolina
     year: '2017'
   FRKGYKoAAAAJ:_Qo2XoVZTnwC:
-    citations: 29
+    citations: 30
     title: 'Modeling Freight Mode Choice Using Machine Learning Classifiers: A Comparative Study Using the Commodity Flow Survey (CFS) Data'
     year: '2021'
   FRKGYKoAAAAJ:_xSYboBqXhAC:
@@ -141,7 +141,7 @@ papers:
     title: Examining Rail Transportation Route of Crude Oil in the United States Using Crowdsourced Social Media Data
     year: '2024'
   FRKGYKoAAAAJ:cFHS6HbyZ2cC:
-    citations: 9
+    citations: 10
     title: 'Unlocking Nighttime Mobility: Land Use and Accessibility in Public Transit for Night Commuters'
     year: '2025'
   FRKGYKoAAAAJ:dfsIfKJdRG4C:
@@ -173,7 +173,7 @@ papers:
     title: 'Modeling Freight Traffic Demand and Highway Networks for Hydrogen Fueling Station Planning: A Case Study of U.S. Interstate 75 Corridor'
     year: '2022'
   FRKGYKoAAAAJ:k_IJM867U9cC:
-    citations: 2
+    citations: 3
     title: 'Exploring the Effects of Population and Employment Characteristics on Truck Flows: An Analysis of NextGen NHTS Origin-Destination Data'
     year: '2023'
   FRKGYKoAAAAJ:lSLTfruPkqcC:
@@ -185,7 +185,7 @@ papers:
     title: 'Mobility Gaps between Low-Income and Not Low-Income Households: A Case Study in New York State'
     year: '2023'
   FRKGYKoAAAAJ:ns9cj8rnVeAC:
-    citations: 30
+    citations: 32
     title: Understanding Electric Vehicle Ownership Using Data Fusion and Spatial Modeling
     year: '2024'
   FRKGYKoAAAAJ:pyW8ca7W8N0C:
@@ -197,15 +197,15 @@ papers:
     title: Development of Models for Road-Rail Intermodal Freight Network under Uncertainty
     year: '2019'
   FRKGYKoAAAAJ:r0BpntZqJG4C:
-    citations: 10
+    citations: 11
     title: 'Providing Levelized Cost and Waiting Time Inputs for HDV Hydrogen Refueling Station Planning: A Case Study of U.S. I-75 Corridor'
     year: '2022'
   FRKGYKoAAAAJ:rO6llkc54NcC:
-    citations: 20
+    citations: 21
     title: 'Agent-Based Modeling for Multimodal Transportation of  for Carbon Capture, Utilization, and Storage: CCUS-Agent'
     year: '2025'
   FRKGYKoAAAAJ:roLk4NBRz8UC:
-    citations: 120
+    citations: 122
     title: Factors Influencing Injury Severity of Crashes Involving HAZMAT Trucks
     year: '2018'
   FRKGYKoAAAAJ:u-x6o8ySG0sC:
@@ -213,7 +213,7 @@ papers:
     title: Freight Traffic Assignment Methodology for Large-Scale Road-Rail Intermodal Networks
     year: '2015'
   FRKGYKoAAAAJ:ufrVoPGSRksC:
-    citations: 188
+    citations: 189
     title: Data Analytics for Intermodal Freight Transportation Applications
     year: '2017'
   FRKGYKoAAAAJ:vV6vV6tmYwMC:
